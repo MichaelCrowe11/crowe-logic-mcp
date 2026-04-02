@@ -1,0 +1,2 @@
+[console_scripts]
+crowe-logic-mcp = crowe_logic_mcp:main

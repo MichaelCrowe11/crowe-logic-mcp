@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+crowe_logic_mcp/__init__.py
+crowe_logic_mcp/__main__.py
+crowe_logic_mcp/server.py
+crowe_logic_mcp.egg-info/PKG-INFO
+crowe_logic_mcp.egg-info/SOURCES.txt
+crowe_logic_mcp.egg-info/dependency_links.txt
+crowe_logic_mcp.egg-info/entry_points.txt
+crowe_logic_mcp.egg-info/requires.txt
+crowe_logic_mcp.egg-info/top_level.txt
